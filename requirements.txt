@@ -1,0 +1,6 @@
+Flask
+requests
+flask_sqlalchemy
+flask_login
+python-dotenv
+flask-livereload

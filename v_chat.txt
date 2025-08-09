@@ -1,0 +1,8 @@
+You: hi
+Bot: I'm having trouble connecting to the AI right now.
+Reason: Technical difficulty
+
+You: hii
+Bot: I'm having trouble connecting to the AI right now.
+Reason: Technical difficulty
+
